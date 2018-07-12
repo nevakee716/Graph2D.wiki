@@ -32,6 +32,7 @@ Here is an exemple :
 ```
 {
     "disable0": true, // if true will not display the dot with a value of 0
+    "isMinimalist": true, // if true, the graph will be minimal
     "mesurementNodes": {
         "mesure_20115_1779468335": { //nodeID
             "propertyXScriptname": ["datedemesure"], //propertyScripName in lowercase
@@ -42,6 +43,11 @@ Here is an exemple :
 
 ```
 
+### isMinimalist
+
+If this option is turn on, the graph will be smaller (work only with one Y property), you can click to expend the graph
+
+<img src="https://raw.githubusercontent.com/nevakee716/Graph2D/master/screen/3.jpg" alt="Drawing" style="width: 95%;"/>
 
 
 
