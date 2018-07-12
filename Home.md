@@ -1,10 +1,11 @@
 | **Name** | **Layout Graph2D** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 1.0 |
+| **Updated by** | Mathias PFAUWADEL | 1.1 |
 
 
 ## Patch Notes
 
+* 1.1 : Adding minimalist behaviour
 * 1.0 : 1st version working
 
 ## Description 
