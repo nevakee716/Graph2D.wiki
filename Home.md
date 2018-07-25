@@ -35,7 +35,7 @@ Here is an exemple :
 {
     "disable0": true, // if true will not display the dot with a value of 0
     "isMinimalist": true, // if true, the graph will be minimal
-    "complementaryNode" : ["nodeID1","nodeID2"]
+    "complementaryNode" : ["nodeID1","nodeID2"] // allow to add node that are not below your layout
     "mesurementNodes": {
         "mesure_20115_1779468335": { //nodeID
             "parentName" : "Mesure", // optionnal
